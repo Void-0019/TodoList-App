@@ -47,7 +47,7 @@ src/
 ## ▶️ Getting Started
 
 ### 1️⃣ Clone the repository
-git clone https://github.com/your-void-0019/TodoList-App.git
+git clone https://github.com/Void-0019/TodoList-App.git
 
 ### 2️⃣ Navigate into the project
 cd todo-app
